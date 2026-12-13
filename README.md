@@ -1,18 +1,18 @@
-# Hi, I'm Mohamed Roshdy 👋
+# Hi, I'm Mohamed Roshdy (Roshdy)
 
 **Data Analyst | Digital, Product & Conversion Analytics** · Cairo, Egypt · Open to remote, freelance and contract work
 
-I turn messy behavioural and business data into clear answers: where users drop off, why, and what fixing it is worth. Four years in analytics, including 2+ years in client-facing digital experience analytics, delivering 70+ end-to-end analyses for 30+ global brands across retail, automotive, telecom, banking and government.
+I turn raw behavioural and business data into clear answers: what the biggest opportunities are? How to tackle them? and what fixing them improves? Four years in analytics, including 2+ years in client-facing digital experience analytics, delivering 70+ end-to-end analyses for 30+ global brands across retail, automotive, telecom, banking and government.
 
 ## What I work with
 
 - **Analysis:** funnel and journey analysis, cohort and retention analysis, A/B testing and statistics, segmentation, root-cause analysis, revenue and ROI impact sizing
-- **Tools:** SQL (BigQuery, ClickHouse), Python (pandas, NumPy), Power BI, Tableau, Excel / Power Query, Google Analytics 4, Contentsquare, Heap
+- **Tools:** SQL (BigQuery, ClickHouse, MySQL, PostgreSQL), Python (pandas, NumPy), Power BI, Tableau, Excel / Power Query, Google Analytics 4, Contentsquare, Heap
 - **Delivery:** stakeholder scoping, KPI definition, executive presentations, data storytelling
 
 ## Portfolio projects
 
-All projects use public data. Each README follows the same structure as a client readout: business question → data quality checks → method → findings → estimated impact → recommendations → limitations.
+All the projects below use public data. Each README follows the same structure as a project presentation: business question > data quality checks > method/methodology> findings > estimated impact > recommendations > limitations.
 
 | Project | Question | Tools | Status |
 | --- | --- | --- | --- |
